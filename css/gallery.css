@@ -1,0 +1,38 @@
+div.gallery
+{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+div.gallery-item
+{
+  margin: 2px;
+  border: 2px solid #777777;
+  width: 180px;
+  border-radius: 12px;
+}
+div.gallery-item:hover
+{
+  border: 2px solid #454545;
+}
+
+div.gallery-item img
+{
+  width: 100%;
+  height: auto;
+  border: 0px solid #777777;
+  border-radius: 12px;
+}
+
+div.gallery-item div.desc
+{
+  padding: 8px;
+  text-align: center;
+}
+desctxt
+{
+  color: #777777;
+  text-align: center;
+  font-size: 18px;
+  font-family: "Iosevka Charon";
+}
